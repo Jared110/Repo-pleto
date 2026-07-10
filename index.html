@@ -1,140 +1,148 @@
-<html>
+<!DOCTYPE html>
+
+<html lang="es">
 <head>
-    <title>MIS PROYECTOS DE ANIMACION WEB</title>
+    <meta charset="UTF-8">
+    <title>Mis Proyectos de Animación Web</title>
     <style>
         body {
             margin: 0;
-            padding: 0;
+            font-family: Arial, sans-serif;
             background-image: url(img/Om9PX.jpg);
             background-size: cover;
         }
-        h1{
-            text-align:center;  
-            color: white;
-        }
-        .tarjeta{
-            width:300px;
-            height: 400px;
-            position: absolute;
-            background-size: cover;
-            border: 2px solid black;
-        }
 
-        .tarjeta1{
-            background-image: url(img/ajedrez.jpg);
-            left: 20px;
-            top: 100px;
-        }
-        .tarjeta2{
-            background-image: url(img/samaltman.jpg);
-            left: 350px;
-            top: 100px;
-        }
-        .tarjeta3{
-            background-image: url(img/cohete.png);
-            left: 690px;
-            top: 100px;
-        }
-        .tarjeta4{
-            background-image: url(img/eYS0q.jpg);
-            left: 1025px;
-            top: 100px;   
-        }
-        .tarjeta4y2{
-            background-image: url(img/coquito.jpg);
-            background-size: cover;
-            left: 1350px;
-            top: 100px;   
-        }
-        .tarjeta5{
-            background-image: url(img/WItex.jpg);
-            background-size: cover;
-            left: 1670px;
-            top: 100px;   
-        }
-        .tarjeta6{
-            background-image: url(img/gym.avif);
-            background-size: cover;
-            left: 690px;
-            top: 540px;  
-        }
-        .tarjeta7{
-            background-image: url(img/f912356377a54527c9fce89787a21ebec7007270-8192x3458.avif);
-            background-size: cover;
-            left: 1025px;
-            top: 540px;   
-        }
+```
+    /* MENU FIJO */
+    .menu {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(0,0,0,0.9);
+        color: white;
+        padding: 15px;
+        text-align: center;
+        z-index: 1000;
+    }
 
-        .tarjeta:hover{
-            transition:1s;
-            scale:1.15;
-            z-index: 1;
-        }
+    .menu a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
 
-        .texto{
-            position: absolute;
-            bottom: 0;
-            width: 300px;
-            background: rgba(0, 0, 0, 0.7);
-            text-align: center;
-            padding: 10px 0;
-            color: white;
-        }
-    </style>
+    .menu a:hover {
+        color: #00c3ff;
+    }
+
+    h1 {
+        text-align: center;
+        color: white;
+        margin-top: 100px;
+    }
+
+    /* CONTENEDOR FLEX */
+    .contenedor {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .tarjeta {
+        width: 280px;
+        height: 380px;
+        background-size: cover;
+        background-position: center;
+        border-radius: 15px;
+        overflow: hidden;
+        position: relative;
+        transition: 0.5s;
+    }
+
+    .tarjeta:hover {
+        transform: scale(1.1);
+    }
+
+    .texto {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        background: rgba(0,0,0,0.7);
+        color: white;
+        text-align: center;
+        padding: 10px;
+    }
+</style>
+```
+
 </head>
 <body>
 
-    <h1>MIS PROYECTOS WEB</h1>
+```
+<!-- MENU -->
+<div class="menu">
+    <a href="#">Inicio</a>
+    <a href="#">Proyectos</a>
+    <a href="#">Contacto</a>
+</div>
 
-    <div class="contenedor">
+<h1>MIS PROYECTOS WEB</h1>
 
-        <a href="ANIMACION 1/index.html">
-            <div class="tarjeta tarjeta1">
-                <div class="texto">Proyecto 1 - Tablero de ajedrez</div>
-            </div>
-        </a>
+<div class="contenedor">
 
-        <a href="ANIMACION 2/index.html">
-            <div class="tarjeta tarjeta2">
-                <div class="texto">Proyecto 2 - SAM ALTMAN</div>
-            </div>
-        </a>
+    <a href="ANIMACION 1/index.html">
+        <div class="tarjeta" style="background-image: url(img/ajedrez.jpg);">
+            <div class="texto">Proyecto 1 - Tablero de ajedrez</div>
+        </div>
+    </a>
 
-        <a href="ANIMACION 3/index.html">
-            <div class="tarjeta tarjeta3">
-                <div class="texto">Proyecto 3 - Cohete</div>
-            </div>
-        </a>
+    <a href="ANIMACION 2/index.html">
+        <div class="tarjeta" style="background-image: url(img/samaltman.jpg);">
+            <div class="texto">Proyecto 2 - SAM ALTMAN</div>
+        </div>
+    </a>
 
-        <a href="ANIMACION 4/index.html">
-            <div class="tarjeta tarjeta4">
-                <div class="texto">Proyecto 4 - ANIMACION</div>
-            </div>
-        </a>
+    <a href="ANIMACION 3/index.html">
+        <div class="tarjeta" style="background-image: url(img/cohete.png);">
+            <div class="texto">Proyecto 3 - Cohete</div>
+        </div>
+    </a>
 
-        <a href="ANIMACION 4.2/index.html">
-            <div class="tarjeta tarjeta4y2">
-                <div class="texto">Proyecto 5 - Coqueate</div>
-            </div>
-        </a>
+    <a href="ANIMACION 4/index.html">
+        <div class="tarjeta" style="background-image: url(img/eYS0q.jpg);">
+            <div class="texto">Proyecto 4 - Animación</div>
+        </div>
+    </a>
 
-        <a href="ANIMACION 5/index.html">
-            <div class="tarjeta tarjeta5">
-                <div class="texto">Proyecto 6 - PAYASO</div>
-            </div>
-        </a>
-        <a href="ANIMACION 6/index.html">
-            <div class="tarjeta tarjeta6">
-                <div class="texto">Proyecto 7 - GYM</div>
-            </div>
-        </a>
-        <a href="ANIMACION 7/index.html">
-            <div class="tarjeta tarjeta7">
-                <div class="texto">Proyecto 8 - scale</div>
-            </div>
-        </a>
+    <a href="ANIMACION 4.2/index.html">
+        <div class="tarjeta" style="background-image: url(img/coquito.jpg);">
+            <div class="texto">Proyecto 5 - Coqueate</div>
+        </div>
+    </a>
 
-    </div>
+    <a href="ANIMACION 5/index.html">
+        <div class="tarjeta" style="background-image: url(img/WItex.jpg);">
+            <div class="texto">Proyecto 6 - Payaso</div>
+        </div>
+    </a>
+
+    <a href="ANIMACION 6/index.html">
+        <div class="tarjeta" style="background-image: url(img/gym.avif);">
+            <div class="texto">Proyecto 7 - GYM</div>
+        </div>
+    </a>
+
+    <a href="ANIMACION 7/index.html">
+        <div class="tarjeta" style="background-image: url(img/f912356377a54527c9fce89787a21ebec7007270-8192x3458.avif);">
+            <div class="texto">Proyecto 8 - Scale</div>
+        </div>
+    </a>
+
+</div>
+```
 
 </body>
 </html>
